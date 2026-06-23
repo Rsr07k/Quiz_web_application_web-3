@@ -1,0 +1,60 @@
+*{
+    font-family: "poppins", sans-serif;
+    box-sizing: border-box;
+    margin: 0px;
+    padding:0px;
+}
+.login-page{
+  height:100vh;
+  width:100vw;
+  display:flex;
+  background: linear-gradient(to right,rgb(5, 5, 50),rgb(12, 12, 71),rgb(19, 19, 100),rgb(10, 10, 68));
+}
+.box{
+    margin: auto;
+    padding:10px 20px 10px 20px;
+    width:300px;
+    display:flex;
+    flex-direction: column;
+    height:350px;
+    gap: 5px;
+    border-radius: 5px;
+    background-color:rgb(202, 172, 117);
+    box-shadow: 0px 0px 5px white;
+    border:none;
+  
+}
+.heading{
+    font-size:1.5rem;
+    border-bottom: 1px solid grey;
+    width:100%;
+    text-align:center;
+    padding-bottom: 10px;
+    padding-top:0px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap:4px;
+    
+}
+form button{
+   
+    width:120px;
+    align-self:center;
+    background-color:rgb(183, 208, 183);
+    border:1px solid black;
+    height:25px;
+    border-radius: 5px;
+}
+form button:hover{
+    background-color: rgb(116, 201, 116);
+    transform: scale(1.05);
+    transition:0.3s;
+}
+ form input{
+height:30px;
+padding:0px 20px 0px 20px ;
+border-radius:5px;
+border:none;
+}
