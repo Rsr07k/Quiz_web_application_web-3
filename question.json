@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is 2 + 2?",
+    "options": ["1", "2", "4", "5"],
+    "answer": 2
+  },
+  {
+    "question": "Capital of India?",
+    "options": ["Delhi", "Mumbai", "Chennai", "Kolkata"],
+    "answer": 0
+  }
+]

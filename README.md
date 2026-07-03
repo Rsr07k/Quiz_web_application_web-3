@@ -1,30 +1,33 @@
 # Quiz App
 
-A simple Quiz Application being built using HTML, CSS, and JavaScript.
+A simple Quiz Application built using HTML, CSS, and JavaScript.
 
 ## Project Overview
 
-This project aims to create an interactive quiz platform where users can log in and attempt quiz questions. The application is currently in the initial development stage.
+This project creates a quiz platform with a login page and quiz flow. Users enter credentials on the login page and are redirected to the quiz interface when validation succeeds.
 
 ## Current Progress
 
 ### Completed
-- Login Form UI
-- Basic HTML Structure
-- Basic CSS Styling
+- Login page UI with HTML and CSS
+- Login validation logic in `script.js`
+- Redirect from `index.html` to `quiz.html` after successful login
+- Quiz page skeleton with a start screen, quiz container, and result box
+- Question data stored in `question.json`
 
 ### In Progress
-- JavaScript Functionality
+- Quiz question rendering and answer selection logic in `quiz.js`
+- Score tracking and result calculation
+- Feedback for correct/incorrect answers
+- Smooth next-question navigation
+- Improving UX for the quiz screen and restart flow
 
 ### Planned Features
-- User Login Validation
-- Quiz Questions Display
-- Multiple Choice Questions (MCQs)
-- Answer Checking
-- Correct/Wrong Feedback
-- Next Question Navigation
-- Score Tracking
-- Final Result Page
+- Full quiz engine with multiple question support
+- Answer evaluation and scoring
+- Final result display
+- Retry and restart quiz behavior
+- Better input validation and user messaging on login
 
 ## Technologies Used
 
@@ -35,38 +38,27 @@ This project aims to create an interactive quiz platform where users can log in 
 ## Project Structure
 
 ```text
-Quiz-App/
-│
+quizapp/
 ├── index.html
+├── quiz.html
 ├── style.css
 ├── script.js
+├── quiz.js
+├── question.json
 └── README.md
 ```
 
-## Future Workflow
+## Current Workflow
 
-1. User enters login details.
-2. User logs in successfully.
-3. Quiz questions are displayed.
-4. User selects an answer.
-5. User submits the answer.
-6. The application shows whether the answer is correct or incorrect.
-7. User moves to the next question.
-8. Final score is displayed after completing the quiz.
-
-## Learning Objectives
-
-This project is helping me learn:
-
-- HTML Forms
-- CSS Layout and Styling
-- JavaScript DOM Manipulation
-- Event Handling
-- Form Validation
-- Dynamic Content Rendering
+1. User opens the login page.
+2. User enters name, password, date of birth, and age.
+3. The app validates credentials in `script.js`.
+4. If verification passes, the app loads `quiz.html`.
+5. The quiz screen is ready to start the quiz.
+6. Question data is available in `question.json`.
 
 ## Status
 
 🚧 Under Development
 
-Current Stage: Login Form (HTML & CSS) Completed
+Current Stage: Login and quiz page structure are implemented; quiz logic and results are being developed.
